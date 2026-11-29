@@ -1,9 +1,9 @@
 ---
 title: "Sainik School Mainpuri: The Complete Parents' Guide (2027-28)"
 date: 2026-11-28T21:15:00+05:30
-lastmod: 2026-11-28T21:15:00+05:30
+lastmod: 2026-11-29T07:15:00+05:30
 draft: false
-description: "Sainik School Mainpuri — Uttar Pradesh's newest Sainik School, the 30th in India, with 90 Class 6 seats and 12 Class 9 seats for 2027-28. Admission, seats, fees of Rs 2,23,212, the daily routine, and the honest questions to ask before you choose UP's youngest Sainik School."
+description: "Sainik School Mainpuri — one of Uttar Pradesh's youngest Sainik Schools, the 30th in India, with 90 Class 6 seats and 12 Class 9 seats for 2027-28. Admission, seats, fees of Rs 2,23,212, the daily routine, and the honest questions to ask before you choose UP's second-youngest Sainik School."
 keywords: ["Sainik School Mainpuri", "Sainik School Mainpuri admission 2027", "Sainik School Mainpuri seats", "Sainik School Mainpuri fees", "Mainpuri Sainik School", "AISSEE 2027 Mainpuri", "Sainik Schools in Uttar Pradesh"]
 author: "Nisha Sharma"
 author_title: "Education Writer"
@@ -15,7 +15,7 @@ faqs:
   - question: "How many seats does Sainik School Mainpuri have for 2027-28?"
     answer: "Mainpuri has 90 Class 6 seats — 55 for Uttar Pradesh boys, 25 for boys from other states, and 10 for girls (5 Uttar Pradesh, 5 other states) — and 12 Class 9 seats (7 boys and 5 girls). The figures are tentative, as listed in the AISSEE 2027 information bulletin, Appendices VI-A and VI-A1."
   - question: "When was Sainik School Mainpuri founded?"
-    answer: "It became functional on 22 July 2019, when its first batch of Class 6 started, under a memorandum of agreement signed between the Ministry of Defence and the Government of Uttar Pradesh on 30 April 2015. It is the 30th Sainik School in India and the newest of Uttar Pradesh's four Sainik Schools."
+    answer: "It became functional on 22 July 2019, when its first batch of Class 6 started, under a memorandum of agreement signed between the Ministry of Defence and the Government of Uttar Pradesh on 30 April 2015. It is the 30th Sainik School in India and the second-newest of Uttar Pradesh's four Sainik Schools (Amethi, opened in 2020, is the newest)."
   - question: "What are the fees at Sainik School Mainpuri?"
     answer: "A new Class 6 cadet pays Rs 2,23,212 for 2026-27 (Rs 2,21,712 for SC/ST), as per the school's official fee document: tuition Rs 1,28,615, dietary charges Rs 53,097, clothing Rs 30,000, pocket money Rs 3,000, incidental charges Rs 1,500, laundry Rs 4,000 and caution money Rs 3,000. Classes 7 to 12 pay Rs 2,00,212. Fees rise every year, so confirm the 2027-28 figure with the school before paying."
   - question: "How do I get my child admitted to Sainik School Mainpuri?"
@@ -28,14 +28,14 @@ faqs:
 
 > **Last verified: 28 November 2026.** The founding date (functional 22 July 2019; MoA signed 30 April 2015), the 30th-school status, the first principal (Lt Col Agnivesh Pandey), the campus address and the contact details are ✅ **CONFIRMED** from the school's own website as reported by The Speedy Brains (checked 28 October 2026). The seat numbers are ✅ **CONFIRMED** — verified from the NTA AISSEE 2027 information bulletin (Appendix VI-A for Class 6, Appendix VI-A1 for Class 9), cross-checked against The Speedy Brains, Vikramaditya Academy and SarkariJob, and our own [AISSEE 2027 seat matrix](/news/aissee-2027-3160-class-6-seats-731-class-9-seats-2026-11-24/). The fee figure is 🔶 **REPORTED** — Rs 2,23,212 is from the school's official fee document for 2026-27, titled "Proposed Fee Structure", as quoted by The Speedy Brains. The daily routine is 🔶 **TYPICAL** — Mainpuri does not publish its own routine online, so the times below are a standard Sainik School day, not Mainpuri's confirmed timetable. AISSEE 2027 dates, fees, age limits and exam pattern are ✅ **CONFIRMED** from the NTA public notice and information bulletin of 3 November 2026.
 
-![Students in a classroom — Sainik School Mainpuri is Uttar Pradesh's newest Sainik School, with 90 Class 6 seats for 2027-28](/images/inbody/sainik-school-mainpuri-complete-parents-guide-2027-2026-11-28.webp)
+![Students in a classroom — Sainik School Mainpuri is one of Uttar Pradesh's youngest Sainik Schools, with 90 Class 6 seats for 2027-28](/images/inbody/sainik-school-mainpuri-complete-parents-guide-2027-2026-11-28.webp)
 *Photo: Pexels*
 
-## Western UP's Sainik School — and the youngest of the four
+## Western UP's Sainik School — and the second-youngest of the four
 
 Here is the fact that shapes everything else in this guide: **Sainik School Mainpuri has 90 Class 6 seats and 12 Class 9 seats for 2027-28.** Ninety is a solid intake — not the biggest in the country, but a real one, and 60 of those 90 seats belong to Uttar Pradesh children. For a family in Mainpuri, Etah, Farrukhabad, Kannauj or Auraiya, this is the Sainik School that was built for them.
 
-Mainpuri is also the newest of Uttar Pradesh's four Sainik Schools. Lucknow is the old one, founded in 1960. Jhansi and Amethi came later. Mainpuri became functional on **22 July 2019**, when its first batch of Class 6 walked in — the 30th Sainik School in India. That newness cuts both ways, and this guide is honest about both sides: a young school with modern buildings and a small, close-knit campus, and a young school still writing its NDA record.
+Mainpuri is the second-newest of Uttar Pradesh's four Sainik Schools — Amethi, which opened in 2020, is the newest. Lucknow is the old one, founded in 1960. Jhansi and Amethi came later. Mainpuri became functional on **22 July 2019**, when its first batch of Class 6 walked in — the 30th Sainik School in India. That newness cuts both ways, and this guide is honest about both sides: a young school with modern buildings and a small, close-knit campus, and a young school still writing its NDA record.
 
 The setting matters too. The campus sits in Nauner Kharra village on the Agra–Mainpuri Road, about 12 km from Mainpuri railway station and bus stand. Mainpuri district is agricultural heartland — flat, fertile, and deeply connected to the land — and the region's families have sent sons to the Army for generations. The school was created to give that tradition a structured path: NDA preparation, in a residential school, close to home.
 
@@ -139,7 +139,7 @@ If the form is still pending, our [last-weekend checklist](/news/aissee-2027-4-d
 
 **What if your child is a girl?** She would join a school with 10 Class 6 girls' seats and 5 in Class 9 this year, in a system where girls have been admitted since 2021-22. Read our [girls' quota guide](/blog/girls-quota-sainik-schools-explained-2026-10-22/) for how the 10-percent rule works across all 33 schools.
 
-**How does Mainpuri compare with the other UP schools?** Lucknow is the old, established name; Jhansi and Amethi sit in between; Mainpuri is the youngest and the closest for western UP families. All four admit through the same AISSEE, charge broadly similar fees, and reserve 67 percent of seats for UP domicile. The choice is mostly about distance, and about whether you prefer an old school's record or a young school's campus. Read our [Uttar Pradesh schools guide](/states/uttar-pradesh/) to compare all four before you fill in your school preferences.
+**How does Mainpuri compare with the other UP schools?** Lucknow is the old, established name; Jhansi and Amethi sit in between; Mainpuri is the second-youngest and the closest for western UP families. All four admit through the same AISSEE, charge broadly similar fees, and reserve 67 percent of seats for UP domicile. The choice is mostly about distance, and about whether you prefer an old school's record or a young school's campus. Read our [Uttar Pradesh schools guide](/states/uttar-pradesh/) to compare all four before you fill in your school preferences.
 
 Mainpuri is not the oldest Sainik School, the biggest, or the most famous. It is the one built for western UP — and for a family in Mainpuri district, that is the point. The school is twelve kilometres away. The seats are there. The form closes on 2 December.
 
@@ -149,7 +149,7 @@ Mainpuri is not the oldest Sainik School, the biggest, or the most famous. It is
 Mainpuri has 90 Class 6 seats — 55 for Uttar Pradesh boys, 25 for boys from other states, and 10 for girls (5 Uttar Pradesh, 5 other states) — and 12 Class 9 seats (7 boys and 5 girls). The figures are tentative, as listed in the AISSEE 2027 information bulletin, Appendices VI-A and VI-A1.
 
 **When was Sainik School Mainpuri founded?**
-It became functional on 22 July 2019, when its first batch of Class 6 started, under a memorandum of agreement signed between the Ministry of Defence and the Government of Uttar Pradesh on 30 April 2015. It is the 30th Sainik School in India and the newest of Uttar Pradesh's four Sainik Schools.
+It became functional on 22 July 2019, when its first batch of Class 6 started, under a memorandum of agreement signed between the Ministry of Defence and the Government of Uttar Pradesh on 30 April 2015. It is the 30th Sainik School in India and the second-newest of Uttar Pradesh's four Sainik Schools (Amethi, opened in 2020, is the newest).
 
 **What are the fees at Sainik School Mainpuri?**
 A new Class 6 cadet pays Rs 2,23,212 for 2026-27 (Rs 2,21,712 for SC/ST), as per the school's official fee document: tuition Rs 1,28,615, dietary charges Rs 53,097, clothing Rs 30,000, pocket money Rs 3,000, incidental charges Rs 1,500, laundry Rs 4,000 and caution money Rs 3,000. Classes 7 to 12 pay Rs 2,00,212. Fees rise every year, so confirm the 2027-28 figure with the school before paying.
