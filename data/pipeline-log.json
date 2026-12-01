@@ -1648,7 +1648,9 @@
    "title": "AISSEE Application Form: Photo and Signature Requirements — the Exact Rules, and the Mistakes That Get Forms Rejected",
    "topic_id": 21,
    "notes": "Evening 29 Nov 2026: bank topic 21 (topic 20 already published 30 Sep as aissee-2028-when-to-start-preparing). All specs CONFIRMED from NTA AISSEE 2027 bulletin opened today (§7.1.5.1-7.1.5.4): photo JPG 10-200KB, on/after 1 Jul 2026, 80% face, ears visible, white bg; signature JPG 10-50KB running hand black ink; thumb JPG 10-50KB blue ink; certs PDF 50-300KB. 6 blog FAQs. Cursor 19 -> 21."
-  }
+  },
+  "aissee-form-submitted-what-happens-next-5-dates-after-2-december-2026-12-01",
+  "school-exams-december-aissee-prep-unit-tests-2026-12-01"
  ],
  "items": [
   {
@@ -4562,7 +4564,23 @@
    "slug": "aissee-gk-december-freeze-static-gk-lock-plan-2026-12-01",
    "title": "AISSEE GK in December: Freeze the Current Affairs, Lock the Static GK That Repeats Every Year",
    "notes": "Evening 1 Dec 2026: fresh-angle restart on bank topic 14 (static-vs-CA balance already covered twice; this one is the December freeze rule + 15-minute daily slot + 7-day bucket rotation, distinct angle). GK 25Q/50 marks Class 6 CONFIRMED from bulletin; no negative marking; exam 31 Jan 2027. Cursor stays 40 (bank 1-192 exhausted). 6 blog FAQs. 1007 words prose."
+  },
+  {
+   "date": "2026-12-01",
+   "run": "night",
+   "type": "news",
+   "slug": "aissee-form-submitted-what-happens-next-5-dates-after-2-december-2026-12-01",
+   "title": "Form Submitted? What Happens Next — the 5 AISSEE Dates After 2 December",
+   "notes": "Night 1 Dec 2026: explainer fallback — no genuinely new AISSEE news in 48h (AISSEE deadline + RIMCEE admit card + RMS CET + week-ahead all covered today; JNVST unofficial keys covered 29 Nov). Post-submission timeline: late window 3-6 Dec +Rs 500, correction 7-9 Dec (editable fields NOT yet published — labelled UNKNOWN), city slip 11 Jan, admit card 25 Jan, exam 31 Jan. All dates CONFIRMED from bulletin via EdexLive + Jagran Josh (both opened this run); figures 1,81,975 registered / 1,18,679 paid / 63,296 unpaid (NTA 30 Nov via Jagran Josh). 4 news FAQs. 748 words prose."
+  },
+  {
+   "date": "2026-12-01",
+   "run": "night",
+   "type": "blog",
+   "slug": "school-exams-december-aissee-prep-unit-tests-2026-12-01",
+   "title": "School Exams in December? How to Keep AISSEE Prep Alive When Unit Tests Take Over",
+   "notes": "Night 1 Dec 2026: fresh non-bank angle — 192-topic bank fully exhausted (ids 41-192 all published under variant titles; verified one by one; cursor stays 40). December school-exam collision: school syllabus overlaps AISSEE syllabus; Intelligence + GK are the only sections schools never test. Original overlap table + school-exam-week daily plan + December checklist. Facts CONFIRMED from bulletin (exam 31 Jan 2027; Class 6 150 min/125Q/300; Class 9 180 min/150Q/400; no negative marking). School exam dates vary by school — no dates claimed. 6 blog FAQs. 955 words prose."
   }
  ],
- "entries": 406
+ "entries": 408
 }
