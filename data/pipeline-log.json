@@ -4528,6 +4528,23 @@
       "title": "AISSEE Maths Speed in the Final 61 Days: A Sprint Plan That Fits the Real 150-Minute Paper",
       "blog_topic_id": 1,
       "notes": "Latenoon 1 Dec 2026: bank restart at id 1 (all 192 topics covered by existing files; cursor stays 40). Fresh angle: final-61-days maths speed sprint — minute-budget table, 2-minute rule, 8-week drill ladder, no-calculator rule from NTA bulletin (verified live). Pattern CONFIRMED from AISSEE 2027 bulletin. 5 FAQs."
+    },
+    {
+      "date": "2026-12-01",
+      "run": "afternoon",
+      "type": "news",
+      "slug": "rms-cet-2026-12-days-to-exam-admit-card-due-this-week-2026-12-01",
+      "title": "RMS CET 2026: 12 Days to the 13 December Exam — Admit Card Due This Week",
+      "notes": "Afternoon 1 Dec 2026: no genuinely new AISSEE news in 48h (RIMCEE admit card + 1-day-left deadline covered this morning/latenoon; JNVST unofficial keys covered 29 Nov; RMS city slip covered 29 Nov; Assam 2nd Sainik School covered 17 Nov). Milestone-tied explainer fallback: RMS CET 13 Dec, admit-card window 6-8 Dec EXPECTED (bulletin 5-7 days; AglaSem lists 8 Dec, NTA no exact date). City slip out 26 Nov CONFIRMED via Telegraph + Careers360 opened this run. Pattern table CONFIRMED via AglaSem from bulletin. 4 news FAQs. 646 words prose."
+    },
+    {
+      "date": "2026-12-01",
+      "run": "afternoon",
+      "type": "blog",
+      "blog_topic_id": 104,
+      "slug": "december-mock-slump-aissee-scores-dip-final-60-days-reset-2026-12-01",
+      "title": "The December Mock Slump: Why AISSEE Scores Dip in the Final 60 Days — and the 3-Day Reset",
+      "notes": "Afternoon 1 Dec 2026: fresh-angle restart on bank topic 104 (single-bad-mock playbook published 20 Oct 2026; this one is the December slump pattern + 3-day reset + 3-mock rule, distinct angle). First blog draft (topic 122 status-check) DELETED before publish — near-duplicate of 24 Oct 2026 article found during build verification. Also fixed: both files were dated 14:20 IST while build ran 14:12 IST — Hugo silently excludes future-dated pages; dates reset to 14:12 IST. Cursor stays 40 (bank 1-192 exhausted). 6 blog FAQs. 932 words prose."
     }
   ],
   "entries": 396
