@@ -1652,7 +1652,9 @@
   "aissee-form-submitted-what-happens-next-5-dates-after-2-december-2026-12-01",
   "school-exams-december-aissee-prep-unit-tests-2026-12-01",
   "aissee-2027-late-window-3-6-december-after-tonight-2026-12-02",
-  "rimcee-2026-final-4-days-revision-exam-day-plan-2026-12-02"
+  "rimcee-2026-final-4-days-revision-exam-day-plan-2026-12-02",
+  "rms-cet-2026-admit-card-claim-checked-not-confirmed-2026-12-02",
+  "aissee-2027-class-9-final-60-days-science-sst-plan-2026-12-02"
  ],
  "items": [
   {
@@ -4614,7 +4616,23 @@
    "slug": "rimcee-2026-final-4-days-revision-exam-day-plan-2026-12-02",
    "title": "RIMCEE 2026: The Final 4 Days — What to Revise, What to Stop, and How Sunday 6 December Will Actually Run",
    "notes": "Latenoon 2 Dec 2026: hot-topic blog (RIMCEE exam Sunday 6 Dec, 4 days out) — bank exhausted, cursor stays 40. Exam 10 AM–4 PM, English 125/Maths 200/GK 75 = 400, admit card out 30 Nov — CONFIRMED via TOI + JagranJosh 1 Dec; paper timings from NTA 25 Nov advisory. 6 blog FAQs."
+  },
+  {
+   "date": "2026-12-02",
+   "run": "afternoon",
+   "type": "news",
+   "slug": "rms-cet-2026-admit-card-claim-checked-not-confirmed-2026-12-02",
+   "title": "RMS CET 2026 Admit Card: One Website Says It's Out — Here's What We Could Actually Verify",
+   "notes": "Afternoon 2 Dec 2026: explainer fallback / status check — no genuinely new 48h AISSEE news (deadline + late window + RIMCEE admit card + RMS covered 1-2 Dec). Aggregator latestnotice claimed RMS CET admit card released this morning; NOT verified — no NTA notice found, bulletin window 6-8 Dec, swavid 30 Nov says no date named; portal text read this afternoon showed no admit-card link (JS portal caveat stated). City slip 26 Nov + exam Sun 13 Dec CONFIRMED. 4 news FAQs. 626 words prose."
+  },
+  {
+   "date": "2026-12-02",
+   "run": "afternoon",
+   "type": "blog",
+   "slug": "aissee-2027-class-9-final-60-days-science-sst-plan-2026-12-02",
+   "title": "AISSEE 2027 Class 9: The Final 60 Days Are Not Class 6 With Extra Marks — Your Subject-by-Subject Plan",
+   "notes": "Afternoon 2 Dec 2026: fresh non-bank angle — bank exhausted, cursor stays 40. Class 9-only final-60-days plan (distinct from morning combined marks-per-minute piece): 180 min/150Q/400, Maths 50Q/200, Eng/Int/Sci/SST 25Q/50 each, English only, 25% section + 40% aggregate, no negative marking, exam 31 Jan 2027 — all CONFIRMED from bulletin. Original subject + time-split tables + week-by-week plan. 6 blog FAQs. 1113 words prose."
   }
  ],
- "entries": 412
+ "entries": 414
 }
