@@ -1662,7 +1662,9 @@
     "up-sainik-school-16-days-to-exam-final-fortnight-plan-2026-12-04",
     "aissee-2027-december-weddings-functions-protect-prep-2026-12-04",
     "rimcee-2026-final-48-hours-revision-plan-400-marks-2026-12-04",
-    "aissee-2027-night-revision-routine-last-30-minutes-before-bed-2026-12-04"
+    "aissee-2027-night-revision-routine-last-30-minutes-before-bed-2026-12-04",
+    "aissee-2027-last-day-payment-traps-500-late-fee-2026-12-05",
+    "aissee-2027-maths-rescue-plan-weak-in-maths-57-days-2026-12-05"
   ],
   "items": [
     {
@@ -4830,7 +4832,23 @@
       "slug": "aissee-2027-night-revision-routine-last-30-minutes-before-bed-2026-12-04",
       "title": "The Last 30 Minutes Before Bed: A Night Revision Routine That Actually Sticks for AISSEE",
       "notes": "Night 4 Dec 2026: fresh non-bank angle — bank exhausted, cursor stays 40 (id 166 plateau published 31 Oct; id 168 GK defence/sports/awards published 1 Nov; ids 152, 94, 115, 17 also already live). Night-revision routine: 10+10+10 (error log / recall / tomorrow preview), original week table, what-not-to-do list, parent checklist. Exam facts CONFIRMED from CONTENT-SYSTEM s10 (31 Jan 2027 Sun, 58 days, Cl 6 150/125/300, Cl 9 180/150/400, 25%+40%, no negative marking). Sleep 9-12h as health guidance for the age group. 6 blog FAQs. Prose ~1390 words."
+    },
+    {
+      "date": "2026-12-05",
+      "run": "morning",
+      "type": "news",
+      "slug": "aissee-2027-last-day-payment-traps-500-late-fee-2026-12-05",
+      "title": "AISSEE 2027: Today Is the Last Day at the Normal Fee — 5 Payment Traps That Cost Families ₹500",
+      "notes": "Morning 5 Dec 2026: explainer fallback — no genuinely new 48h news (AISSEE extension covered 2 Dec night; registration numbers covered 4 Dec morning; 10-checks deadline piece covered 4 Dec evening; RIMCEE covered 4 Dec night; RMS CET admit card not out, covered 4 Dec latenoon; JNVST unofficial keys only, covered 29 Nov). Payment-traps angle, distinct from 4 Dec evening 10-checks piece: 5 traps (unpaid registration, last-hour payment, debited-but-no-confirmation, wrong fee, OTP phone), late-fee table Rs 1350/1200, next-week calendar. Revised schedule CONFIRMED via NTA 2 Dec notice (TOI + Moneycontrol opened + Careers360); 11:50 PM EXPECTED (pattern); fees Rs 850/700 CONFIRMED bulletin; 66,707 unpaid = arithmetic from NTA 2 Dec counts. 4 news FAQs. Prose ~633 words."
+    },
+    {
+      "date": "2026-12-05",
+      "run": "morning",
+      "type": "blog",
+      "slug": "aissee-2027-maths-rescue-plan-weak-in-maths-57-days-2026-12-05",
+      "title": "AISSEE 2027: The 57-Day Maths Rescue Plan for Children Who Are Weak in Maths",
+      "notes": "Morning 5 Dec 2026: fresh non-bank angle — bank exhausted, cursor stays 40 (GK covered 1 Dec + 11-week plan; week-by-week 58-day plan covered 4 Dec morning; starting-from-zero covered 4 Dec morning; no weak-in-Maths rescue angle in log). 57 days 5 Dec-31 Jan. 5 topics first + 45-min daily routine + error log + 3-phase rescue calendar + qualifying-bar table (37.5/150 Cl 6, 50/200 Cl 9 — arithmetic). Pattern CONFIRMED from bulletin (Cl 6 150/125/300, Cl 9 180/150/400, no negative marking, 25%+40%, exam Sun 31 Jan 2027 2 PM). 6 blog FAQs. Prose ~1198 words."
     }
   ],
-  "entries": 426
+  "entries": 440
 }
