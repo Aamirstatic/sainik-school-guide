@@ -1,9 +1,9 @@
 ---
 title: "Sainik School Kodagu: 24 Cadets Clear the NDA Written Exam as Sainik Schools Society Inspects the Campus"
 date: 2026-12-05T18:15:00+05:30
-lastmod: 2026-12-05T18:15:00+05:30
+lastmod: 2026-12-06T07:15:00+05:30
 draft: false
-description: "Sainik School Kodagu had a big day on Friday, 5 December 2026: a Sainik Schools Society inspection, the release of its annual magazine Kodaguian, and the news that 24 of its students have qualified the UPSC NDA/NA written examination."
+description: "Sainik School Kodagu had a big day on Saturday, 5 December 2026: a Sainik Schools Society inspection, the release of its annual magazine Kodaguian, and the news that 24 of its students have qualified the UPSC NDA/NA written examination."
 keywords: ["Sainik School Kodagu NDA result", "Kodagu Sainik School 24 cadets NDA", "Sainik Schools Society inspection Kodagu", "NDA written exam Sainik School", "Sainik School Kodagu news"]
 author_name: "Sameer Khan"
 author_title: "Defence Career Counsellor"
@@ -30,7 +30,7 @@ faqs:
 
 ## A Navy Day inspection with a result to show for it
 
-Sainik School Kodagu, at Kushalnagar, had the kind of day every Sainik School parent hopes to read about. On Friday, 5 December 2026, Commodore Rajesh K. Sharma, VSM, of the Sainik Schools Society — the Ministry of Defence body that runs the Sainik Schools — arrived for an official inspection of the campus. And the school had something concrete to show him: **24 of its students have qualified the UPSC NDA/NA written examination.**
+Sainik School Kodagu, at Kushalnagar, had the kind of day every Sainik School parent hopes to read about. On Saturday, 5 December 2026, Commodore Rajesh K. Sharma, VSM, of the Sainik Schools Society — the Ministry of Defence body that runs the Sainik Schools — arrived for an official inspection of the campus. And the school had something concrete to show him: **24 of its students have qualified the UPSC NDA/NA written examination.**
 
 That number is the real story here. Inspection visits happen every year at every Sainik School. A two-dozen-strong group of cadets clearing the NDA written paper in one cycle is not routine — it is the outcome parents are actually buying into when they fill the AISSEE form. The NDA written exam is the first gate on the road to the National Defence Academy, and clearing it in Class 12 is exactly what a Sainik School education is built to produce.
 

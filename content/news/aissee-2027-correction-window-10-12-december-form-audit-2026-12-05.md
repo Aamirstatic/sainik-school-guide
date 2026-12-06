@@ -1,9 +1,9 @@
 ---
 title: "AISSEE 2027 Correction Window Opens 10 December: Do This 5-Day Form Audit Now — There Is No Second Chance"
 date: 2026-12-05T11:15:00+05:30
-lastmod: 2026-12-05T11:15:00+05:30
+lastmod: 2026-12-06T07:15:00+05:30
 draft: false
-description: "The AISSEE 2027 correction window opens on Wednesday, 10 December 2026 and closes on Friday, 12 December. NTA has said there will be no further chance to correct the form after that. Here is the 5-day audit to run on your submitted form now, so the three days are spent fixing — not discovering — mistakes."
+description: "The AISSEE 2027 correction window opens on Thursday, 10 December 2026 and closes on Saturday, 12 December. NTA has said there will be no further chance to correct the form after that. Here is the 5-day audit to run on your submitted form now, so the three days are spent fixing — not discovering — mistakes."
 keywords: ["AISSEE 2027 correction window", "AISSEE 2027 correction window 10 December", "AISSEE form correction", "AISSEE 2027 form mistakes", "AISSEE 2027 correction dates"]
 author_name: "Nisha Sharma"
 author_title: "Education Writer"
@@ -14,7 +14,7 @@ tags: ["AISSEE 2027", "NTA", "Correction Window", "Application Form"]
 categories: ["News"]
 faqs:
   - question: "When is the AISSEE 2027 correction window?"
-    answer: "From Wednesday, 10 December to Friday, 12 December 2026. NTA has said no further opportunity to correct the form will be given after 12 December, so treat those three days as the last chance."
+    answer: "From Thursday, 10 December to Saturday, 12 December 2026. NTA has said no further opportunity to correct the form will be given after 12 December, so treat those three days as the last chance."
   - question: "Can I apply for AISSEE 2027 during the correction window?"
     answer: "No. The correction window is only for fixing details in a form that has already been submitted and paid for. No new applications are accepted after the late-fee window closes on 9 December 2026."
   - question: "What should I check in my AISSEE 2027 form before 10 December?"
@@ -30,7 +30,7 @@ faqs:
 
 ## Three days, then the door closes for good
 
-The AISSEE 2027 correction window opens on **Wednesday, 10 December 2026** and closes on **Friday, 12 December**. Three days. That is the whole of it — and NTA has said, in plain words, that no further opportunity to correct the form will be given after that date.
+The AISSEE 2027 correction window opens on **Thursday, 10 December 2026** and closes on **Saturday, 12 December**. Three days. That is the whole of it — and NTA has said, in plain words, that no further opportunity to correct the form will be given after that date.
 
 Here is the thing most parents miss: the correction window is not a second application window. It is a repair window, and only for forms that are already submitted and paid for. If you have not applied by 9 December — the last day of the late-fee window — there is nothing to correct, because there is no form at all.
 
@@ -66,7 +66,7 @@ Once the correction window closes, the form is final. The next dates to put on t
 
 **When is the AISSEE 2027 correction window?**
 
-From Wednesday, 10 December to Friday, 12 December 2026. NTA has said no further opportunity to correct the form will be given after 12 December, so treat those three days as the last chance.
+From Thursday, 10 December to Saturday, 12 December 2026. NTA has said no further opportunity to correct the form will be given after 12 December, so treat those three days as the last chance.
 
 **Can I apply for AISSEE 2027 during the correction window?**
 
