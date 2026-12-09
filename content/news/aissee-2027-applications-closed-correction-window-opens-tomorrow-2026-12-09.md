@@ -1,9 +1,9 @@
 ---
-title: "AISSEE 2027 Applications Closed — Correction Window Opens Tomorrow, 10 December: Your Last Chance to Fix the Form"
+title: "AISSEE 2027 Applications Close Tonight, 9 December, at 11:50 PM — Correction Window Opens Tomorrow, 10 December: Your Last Chance to Fix the Form"
 date: 2026-12-09T11:15:00+05:30
-lastmod: 2026-12-09T11:15:00+05:30
+lastmod: 2026-12-09T18:18:00+05:30
 draft: false
-description: "The AISSEE 2027 application window closed last night, 9 December, at 11:50 PM. No new forms will be accepted. The correction window opens tomorrow, 10 December, and runs to 12 December — the only chance to fix mistakes in a submitted form. What to check, and what comes next before the 31 January exam."
+description: "The AISSEE 2027 late-fee application window closes tonight, 9 December, at 11:50 PM. No new forms will be accepted after that. The correction window opens tomorrow, 10 December, and runs to 12 December — the only chance to fix mistakes in a submitted form. What to check, and what comes next before the 31 January exam."
 keywords: ["AISSEE 2027 correction window", "AISSEE 2027 applications closed", "AISSEE 2027 form correction 10 December", "AISSEE 2027 last date over", "AISSEE 2027 exam 31 January"]
 author_name: "Nisha Sharma"
 author_title: "Education Writer"
@@ -14,7 +14,7 @@ tags: ["AISSEE 2027", "NTA", "Application Form", "Correction Window", "Deadline"
 categories: ["News"]
 faqs:
   - question: "Can I still apply for AISSEE 2027 now?"
-    answer: "No. The application window, including the late-fee window, closed on Tuesday, 9 December 2026, at 11:50 PM. No new applications are accepted after that. The correction window from 10 to 12 December is only for fixing details in a form that was already submitted and paid for."
+    answer: "Yes — but only until tonight, Wednesday 9 December 2026, at 11:50 PM, with the Rs 500 late fee on top of the normal fee. After that, no new applications are accepted. The correction window from 10 to 12 December is only for fixing details in a form that was already submitted and paid for."
   - question: "When is the AISSEE 2027 correction window?"
     answer: "From Thursday, 10 December to Saturday, 12 December 2026, on the official portal exams.nta.nic.in/sainik-school-society. NTA has said no further chance to correct the form will be given after 12 December."
   - question: "What should I check in the correction window?"
@@ -23,16 +23,16 @@ faqs:
     answer: "Sunday, 31 January 2027, in pen-and-paper OMR mode. Class 6 runs from 2:00 PM to 4:30 PM and Class 9 from 2:00 PM to 5:00 PM. The exam city slip comes on 11 January 2027 and the admit card from 25 January 2027."
 ---
 
-> **Last verified: 9 December 2026.** The closure of the application window last night (9 December 2026, 11:50 PM), the correction window (10–12 December 2026), the city slip (11 January 2027), the admit card (25 January 2027) and the exam date (31 January 2027) are ✅ **CONFIRMED** — from NTA's public notice of 2 December 2026, as reported by The Times of India, Moneycontrol, The Telegraph and JagranJosh. The ₹850 / ₹700 fees and the ₹500 late fee are ✅ **CONFIRMED** from the NTA information bulletin. There is no third application window in the schedule NTA has published.
+> **Last verified: 9 December 2026.** The late-fee application window closing tonight (9 December 2026, 11:50 PM), the correction window (10–12 December 2026), the city slip (11 January 2027), the admit card (25 January 2027) and the exam date (31 January 2027) are ✅ **CONFIRMED** — from NTA's public notice of 2 December 2026, as reported by The Times of India, Moneycontrol, The Telegraph and JagranJosh. The ₹850 / ₹700 fees and the ₹500 late fee are ✅ **CONFIRMED** from the NTA information bulletin. There is no third application window in the schedule NTA has published.
 
 ![A study planner and calendar — the AISSEE 2027 application window has closed and the correction window opens tomorrow](/images/inbody/aissee-2027-applications-closed-correction-window-opens-tomorrow-2026-12-09.webp)
 *Photo: Pexels*
 
-## The door is shut — and the repair window opens tomorrow
+## The door shuts tonight — and the repair window opens tomorrow
 
-Last night, at 11:50 PM, the AISSEE 2027 application window closed. The regular deadline had passed on 5 December; the four-day late-fee window that followed — 6 to 9 December, with an extra ₹500 on top of the normal fee — was the last way in. That way in is now gone. If your child's form was submitted and paid for, you are in; if not, no new application will be accepted, and the honest next step is a backup exam — RMS CET, RIMC or a state Sainik School exam, each on its own calendar.
+Tonight, at 11:50 PM, the AISSEE 2027 application window closes. The regular deadline had passed on 5 December; the four-day late-fee window that followed — 6 to 9 December, with an extra ₹500 on top of the normal fee — was the last way in. That way in closes tonight. If your child's form is submitted and paid for before 11:50 PM, you are in; after that, no new application will be accepted, and the honest next step is a backup exam — RMS CET, RIMC or a state Sainik School exam, each on its own calendar.
 
-For everyone who did apply, tomorrow brings the one job that matters this week.
+For everyone who has applied — or applies tonight — tomorrow brings the one job that matters this week.
 
 ## Tomorrow: three days to fix what is wrong
 
@@ -65,7 +65,7 @@ If you hit a problem in the correction window, NTA's helpdesk is on **011-407590
 ## FAQs
 
 **Can I still apply for AISSEE 2027 now?**
-No. The application window, including the late-fee window, closed on Tuesday, 9 December 2026, at 11:50 PM. No new applications are accepted after that. The correction window from 10 to 12 December is only for fixing details in a form that was already submitted and paid for.
+Yes — but only until tonight, Wednesday 9 December 2026, at 11:50 PM, with the Rs 500 late fee on top of the normal fee. After that, no new applications are accepted. The correction window from 10 to 12 December is only for fixing details in a form that was already submitted and paid for.
 
 **When is the AISSEE 2027 correction window?**
 From Thursday, 10 December to Saturday, 12 December 2026, on the official portal exams.nta.nic.in/sainik-school-society. NTA has said no further chance to correct the form will be given after 12 December.
